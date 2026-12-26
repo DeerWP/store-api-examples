@@ -1,0 +1,10 @@
+{
+  "name": "deerwp-store-api-examples",
+  "version": "1.0.0",
+  "private": true,
+  "description": "DeerWP Store API examples in JavaScript, Python and PHP",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test" }
+}
